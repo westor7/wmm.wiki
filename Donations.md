@@ -34,3 +34,9 @@ FatKiller (IRC) = 44€<br>
 Mortal (Email) = 30€<br>
 JetSky (Facebook) = 22$<br>
 </p>
+
+***
+
+<p align="center">
+Copyright (c) 2002-2020 westor.
+</p>
